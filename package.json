@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "del": "^5.1.0",
-    "puppeteer": "^3.3.0"
+    "del": "^9.0.1",
+    "puppeteer": "^26.1.0"
   }
 }
